@@ -1,6 +1,6 @@
 {
-  "version": "5.17",
-  "release_notes": "Added Geocomposite to walls   ",
-  "download_url": "https://github.com/ahmadyan63/geocore-release/releases/download/5.17/GEOcore_Update_5.17.exe",
+  "version": "5.24",
+  "release_notes": "Modified Structure Tab   ",
+  "download_url": "https://github.com/ahmadyan63/geocore-release/releases/download/5.24/GEOcore_Update_5.24.exe",
   "mandatory": false
 }
